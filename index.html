@@ -17,6 +17,8 @@
   --steel: #212b37;
   --line: #2c3746;
   --denim: #5b9de6;
+  --sage: #a9b99f;
+  --sage-light: #c0cdb7;
   --denim-deep: #2f6bb5;
   --stitch: #4a7fbd;
   --white: #f4f7fb;
@@ -46,7 +48,7 @@ a { color: var(--denim); text-decoration-thickness: 1px; text-underline-offset: 
 a:hover { color: var(--white); }
 :focus-visible { outline: 2px solid var(--denim); outline-offset: 3px; border-radius: 4px; }
 h1, h2, h3, p { margin: 0; }
-h1, h2, h3 { text-wrap: balance; }
+h1, h2, h3 { text-wrap: balance; color: var(--sage); }
 
 .label {
   font-family: var(--font-label);
@@ -101,7 +103,7 @@ h1, h2, h3 { text-wrap: balance; }
   letter-spacing: 0.005em;
   margin-top: 16px;
 }
-.hero h1 em { font-style: normal; color: var(--denim); }
+.hero h1 em { font-style: normal; color: var(--sage-light); }
 .hero .lead { margin-top: 22px; font-size: 1.2rem; color: #d3dbe6; max-width: 36em; }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
 .btn {
@@ -134,13 +136,15 @@ h1, h2, h3 { text-wrap: balance; }
 .orca-side { display: grid; gap: 18px; min-width: 0; }
 .photo { margin: 0; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); background: var(--slate); }
 .photo img { display: block; width: 100%; height: auto; }
+.poster-preview iframe { display: block; width: 100%; height: 780px; border: 0; background: #f5f5f2; }
+@media (max-width: 760px) { .poster-preview iframe { height: 560px; } }
 .photo figcaption { padding: 12px 16px; color: var(--mute); font-size: 0.92rem; }
 
 /* Sections */
 section { padding-block: 56px; border-top: 1px solid var(--line); scroll-margin-top: 12px; }
 .sec-head { display: grid; gap: 12px; margin-bottom: 32px; max-width: 46em; }
 .sec-head .label { display: flex; align-items: center; gap: 10px; color: var(--denim); }
-.sec-head h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.9rem, 5vw, 2.8rem); line-height: 1.1; }
+.sec-head h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.9rem, 5vw, 2.8rem); line-height: 1.1; color: var(--sage); }
 .sec-head p { color: var(--mute); font-size: 1.05rem; }
 
 .panel {
@@ -177,7 +181,7 @@ section { padding-block: 56px; border-top: 1px solid var(--line); scroll-margin-
 .jobs { display: grid; gap: 18px; }
 .job { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr); gap: 24px; }
 .job h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.5rem; line-height: 1.15; }
-.job h3 a { color: var(--white); text-decoration: none; border-bottom: 2px solid var(--denim); }
+.job h3 a { color: var(--sage-light); text-decoration: none; border-bottom: 2px solid var(--denim); }
 .job h3 a:hover { color: var(--denim); }
 .job .role { margin-top: 10px; color: var(--denim); font-weight: 600; }
 .job .meta { margin-top: 6px; }
@@ -250,7 +254,6 @@ footer .label { color: var(--mute); }
         <li><a href="#wins">Highlights</a></li>
         <li><a href="#orca">ORCA</a></li>
         <li><a href="#work">Experience</a></li>
-        <li><a href="#community">Service</a></li>
         <li><a href="#community">Service &amp; Leadership</a></li>
         <li><a href="#ethic">Work ethic</a></li>
         <li><a href="#skills">Skills</a></li>
@@ -347,9 +350,6 @@ footer .label { color: var(--mute); }
         </aside>
       </div>
       </div>
-        </aside>
-      </div>
-      </div>
       <!-- ORCA Research Project -->
       <div class="panel" style="margin-top:28px;">
         <p class="label" style="color:var(--denim);">Featured Research Project</p>
@@ -386,18 +386,15 @@ footer .label { color: var(--mute); }
            View Research Poster &rarr;
         </a>
 
-        <figure class="photo" style="margin-top:20px;">
-          <a href="orca%20presentation%20spring%202025.pdf"
-             target="_blank"
-             rel="noopener"
-             aria-label="Open the full ORCA research poster PDF">
-            <img src="orca-poster.jpg"
-                 alt="Water Circulation and Productivity in Possession Sound research poster"
-                 loading="lazy">
-          </a>
+        <figure class="photo poster-preview" style="margin-top:20px;">
+          <iframe
+            src="orca%20presentation%20spring%202025.pdf#view=FitH"
+            title="ORCA Spring 2025 research poster: Water Circulation and Productivity in Possession Sound"
+            loading="lazy">
+          </iframe>
           <figcaption>
-            ORCA Spring 2025 research project: Water Circulation &amp; Productivity in Possession Sound.
-            Click the poster image to view the full PDF.
+            ORCA Spring 2025 research poster: Water Circulation &amp; Productivity in Possession Sound.
+            <a href="orca%20presentation%20spring%202025.pdf" target="_blank" rel="noopener">Open the full poster PDF</a>.
           </figcaption>
         </figure>
       </div>
@@ -407,8 +404,7 @@ footer .label { color: var(--mute); }
       <div class="sec-head">
         <p class="label"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.9,8.9 22,9.3 16.5,14 18.2,21 12,17.3 5.8,21 7.5,14 2,9.3 9.1,8.9"/></svg>Experience</p>
         <h2>Three Restaurants Jobs</h2>
-        <p>Every job I’ve held has taught me how to create a better experience for guests. Through these roles, I developed valuable skills such as teamwork, communication, and customer service. I learned that marketing starts with the customer experience itself. By understanding guests' needs, building positive relationships, and creating memorable interactions, I gained insight into how businesses attract, satisfy, and retain customers.
-</p>
+        <p>Across all 3 restaurant jobs, I have learned how much a thoughtful customer experience matters. I have enjoyed helping guests feel welcome, listening to what they need, and working with teammates to make each visit a positive one. These roles have taught me practical service-industry skills, including communication, teamwork, adaptability, attention to detail, and staying composed in a fast-paced environment. I still have a lot to learn, and I value the experience each role has given me.</p>
       </div>
       <div class="jobs">
         <article class="panel job">
@@ -419,7 +415,7 @@ footer .label { color: var(--mute); }
             <a class="visit" href="https://www.fishermanjacks.com/" target="_blank" rel="noopener">Visit fishermanjacks.com &rarr;</a>
           </div>
           <ul>
-            <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.9,8.9 22,9.3 16.5,14 18.2,21 12,17.3 5.8,21 7.5,14 2,9.3 9.1,8.9"/></svg><span><strong>Worked four front-of-house roles</strong> at an upscale Asian-seafood fusion restaurant, from greeting guests at the door to serving the table.</span></li>
+            <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.9,8.9 22,9.3 16.5,14 18.2,21 12,17.3 5.8,21 7.5,14 2,9.3 9.1,8.9"/></svg><span><strong>Helped create a welcoming guest experience</strong> across front-of-house roles at an upscale Asian-seafood fusion restaurant, from greeting guests to supporting service at the table.</span></li>
             <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.9,8.9 22,9.3 16.5,14 18.2,21 12,17.3 5.8,21 7.5,14 2,9.3 9.1,8.9"/></svg><span><strong>Linked the kitchen and the dining room</strong> as expo and food runner, where speed and accuracy shape what the guest remembers.</span></li>
             <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.9,8.9 22,9.3 16.5,14 18.2,21 12,17.3 5.8,21 7.5,14 2,9.3 9.1,8.9"/></svg><span><strong>Made the first impression</strong> as host, setting the tone for every visit.</span></li>
           </ul>
@@ -433,7 +429,7 @@ footer .label { color: var(--mute); }
             <a class="visit" href="https://www.thenetshed.com" target="_blank" rel="noopener">Visit thenetshed.com &rarr;</a>
           </div>
           <ul>
-            <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.9,8.9 22,9.3 16.5,14 18.2,21 12,17.3 5.8,21 7.5,14 2,9.3 9.1,8.9"/></svg><span><strong>Served guests at a seafood market and kitchen</strong> on the Port of Everett waterfront, a place built around fresh, regional seafood.</span></li>
+            <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.9,8.9 22,9.3 16.5,14 18.2,21 12,17.3 5.8,21 7.5,14 2,9.3 9.1,8.9"/></svg><span><strong>Focused on a positive customer experience</strong> while serving guests at a seafood market and kitchen on the Port of Everett waterfront.</span></li>
             <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.9,8.9 22,9.3 16.5,14 18.2,21 12,17.3 5.8,21 7.5,14 2,9.3 9.1,8.9"/></svg><span><strong>Moved across three roles</strong> and covered whatever the floor needed during a rush.</span></li>
             <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.9,8.9 22,9.3 16.5,14 18.2,21 12,17.3 5.8,21 7.5,14 2,9.3 9.1,8.9"/></svg><span><strong>Learned a product people care about</strong>, which made it easier to recommend dishes with confidence.</span></li>
           </ul>
@@ -448,7 +444,7 @@ footer .label { color: var(--mute); }
           </div>
           <ul>
             <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.9,8.9 22,9.3 16.5,14 18.2,21 12,17.3 5.8,21 7.5,14 2,9.3 9.1,8.9"/></svg><span><strong>Earned Employee of the Month</strong> in November 2024 as part of the service team at an Italian restaurant on West Marine View Drive.</span></li>
-            <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.9,8.9 22,9.3 16.5,14 18.2,21 12,17.3 5.8,21 7.5,14 2,9.3 9.1,8.9"/></svg><span><strong>Supported servers during service</strong> so tables turned smoothly and guests were never waiting.</span></li>
+            <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.9,8.9 22,9.3 16.5,14 18.2,21 12,17.3 5.8,21 7.5,14 2,9.3 9.1,8.9"/></svg><span><strong>Helped the service team deliver a smooth guest experience</strong> by supporting servers, preparing tables, and staying attentive to what guests needed.</span></li>
             <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.9,8.9 22,9.3 16.5,14 18.2,21 12,17.3 5.8,21 7.5,14 2,9.3 9.1,8.9"/></svg><span><strong>Started my work history here</strong> and built the habits that carried into every job after.</span></li>
           </ul>
         </article>
@@ -458,14 +454,14 @@ footer .label { color: var(--mute); }
     <section id="community">
       <div class="sec-head">
         <p class="label"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.9,8.9 22,9.3 16.5,14 18.2,21 12,17.3 5.8,21 7.5,14 2,9.3 9.1,8.9"/></svg>Service and leadership</p>
-        <h2>Showing up every week</h2>
-        <p>Volunteering is where I learned to run things behind the scenes so other people can enjoy them.</p>
+        <h2>Volunteer</h2>
+        <p>I enjoy finding ways to help and serve my community, in whatever way is needed. Whether I am supporting an event, helping behind the scenes, or contributing my time and skills, I value being someone others can count on.</p>
       </div>
       <div class="panel community">
         <div>
           <h3>Renew Church, Lynnwood</h3>
           <p class="label" style="margin-top:8px">Volunteer &middot; 2022 to present</p>
-          <p>I have volunteered at Renew Church since 2022. I help prepare and restore event spaces by setting up and taking down tables, chairs, and equipment, while supporting the team with event logistics and hospitality.</p>
+          <p>I have volunteered at Renew Church since 2022. I help prepare and restore event spaces by setting up and taking down tables, chairs, and equipment, while supporting the team with event logistics and hospitality. I genuinely enjoy serving others and contributing wherever an extra set of hands is useful. For me, volunteering is about being present, helping the people around me, and giving back to a community that matters to me.</p>
           <p>I also serve as a bassist in the church band, contributing to live music during services and working with other musicians to support the church community.</p>
           <h3 style="margin-top:22px;">AV booth</h3>
           <p>I operate the soundboard and prepare ProPresenter slides so the audio and visuals run smoothly during services and events. These responsibilities require preparation, attention to detail, and the ability to respond quickly in a live setting.</p>
@@ -487,7 +483,7 @@ footer .label { color: var(--mute); }
         <p class="label"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.9,8.9 22,9.3 16.5,14 18.2,21 12,17.3 5.8,21 7.5,14 2,9.3 9.1,8.9"/></svg>Work ethic</p>
         <h2>When I want it done, it gets done</h2>
       </div>
-      <h stlye= "font-size:40px;">I make a plan, do the next task, and keep going until it is finished!</h>
+      <p class="statement">I make a plan, take the next step, and keep learning and improving until the work is done.</p>
       <div class="wins">
         <article class="panel win">
           <p class="label">Consistency</p>
@@ -533,8 +529,8 @@ footer .label { color: var(--mute); }
       </div>
       <div class="panel goal-panel">
         <p class="label" style="color:var(--denim)">One goal</p>
-        <p class="goal-big">Get it <em>done.</em></p>
-        <p class="goal-text">That is my only goal: finish what I start. I am working toward a marketing degree at Western Washington University and a career in business, and I will keep going until I get there.</p>
+        <p class="goal-big">Learn &amp; <em>improve.</em></p>
+        <p class="goal-text">I want to keep learning, build my skills, and become better at the work I take on. I am competitive in the sense that I hold myself to a high standard and enjoy striving to do great work. I also know improvement comes from listening, learning from people with different strengths, and applying what they teach me. I bring that mindset to my marketing education at Western Washington University and to the opportunities ahead.</p>
         <ol class="path">
           <li><span class="label">Done</span><strong>Running Start at ORCA</strong></li>
           <li><span class="label">Done</span><strong>Associate degree, EvCC</strong></li>
@@ -556,6 +552,7 @@ footer .label { color: var(--mute); }
           <button class="btn solid" id="copy-btn" type="button">Copy email</button>
         </div>
         <p class="note" id="copy-note" role="status"></p>
+        <a class="btn" href="tel:4256166150">Call or text: 425-616-6150</a>
         <a class="btn" href="https://www.linkedin.com/in/henrycrobison/" target="_blank" rel="noopener">Henry Robison on LinkedIn &rarr;</a>
       </div>
     </section>
