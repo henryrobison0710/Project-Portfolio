@@ -207,9 +207,7 @@ section { padding-block: 56px; border-top: 1px solid var(--line); scroll-margin-
 
 /* Contact */
 .contact { display: grid; gap: 18px; justify-items: start; }
-.email-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
-.email { font-family: var(--font-display); font-size: clamp(1.1rem, 4.2vw, 1.8rem); overflow-wrap: anywhere; color: var(--white); }
-.note { color: var(--mute); font-size: 0.92rem; min-height: 1.4em; }
+
 
 footer { border-top: 1px solid var(--line); padding-block: 28px 8px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; color: var(--mute); font-size: 0.92rem; }
 footer .label { color: var(--mute); }
@@ -278,6 +276,7 @@ footer .label { color: var(--mute); }
           <a class="btn solid" href="#wins">See my highlights</a>
           <a class="btn" href="#orca">What is ORCA?</a>
           <a class="btn" href="https://www.linkedin.com/in/henrycrobison/" target="_blank" rel="noopener">LinkedIn &rarr;</a>
+          <a class="btn" href="https://docs.google.com/document/d/1e9BFO6O6eoN3qfJ9y9zIIT1Hjw2cRCc-Hf3Wz7LN79w/edit?tab=t.0" target="_blank" rel="noopener">Resume &rarr;</a>
         </div>
       </div>
       <div class="badge">
@@ -548,13 +547,10 @@ footer .label { color: var(--mute); }
         <p>I am looking for opportunities in marketing, business and hospitality. Email or LinkedIn is the best way to reach me.</p>
       </div>
       <div class="panel contact">
-        <div class="email-row">
-          <span class="email" id="email-text">henryrobison0710@gmail.com</span>
-          <button class="btn solid" id="copy-btn" type="button">Copy email</button>
-        </div>
-        <p class="note" id="copy-note" role="status"></p>
+        <a class="btn" href="mailto:henryrobison0710@gmail.com">Email: henryrobison0710@gmail.com &rarr;</a>
+        <a class="btn" href="https://www.linkedin.com/in/henrycrobison/" target="_blank" rel="noopener">LinkedIn &rarr;</a>
+        <a class="btn" href="https://docs.google.com/document/d/1e9BFO6O6eoN3qfJ9y9zIIT1Hjw2cRCc-Hf3Wz7LN79w/edit?tab=t.0" target="_blank" rel="noopener">Resume &rarr;</a>
         <a class="btn" href="tel:4256166150">Call or text: 425-616-6150</a>
-        <a class="btn" href="https://www.linkedin.com/in/henrycrobison/" target="_blank" rel="noopener">Henry Robison on LinkedIn &rarr;</a>
       </div>
     </section>
   </main>
@@ -567,27 +563,6 @@ footer .label { color: var(--mute); }
 
 <script>
 (function () {
-  var btn = document.getElementById('copy-btn');
-  var note = document.getElementById('copy-note');
-  var text = document.getElementById('email-text');
-  function select() {
-    try {
-      var r = document.createRange();
-      r.selectNodeContents(text);
-      var s = window.getSelection();
-      s.removeAllRanges();
-      s.addRange(r);
-    } catch (e) {}
-  }
-  btn.addEventListener('click', function () {
-    var value = text.textContent.trim();
-    function ok() { note.textContent = 'Email copied.'; }
-    function fail() { select(); note.textContent = 'Email selected. Press copy on your keyboard.'; }
-    try {
-      navigator.clipboard.writeText(value).then(ok, fail);
-    } catch (e) { fail(); }
-  });
-
   var links = Array.prototype.slice.call(document.querySelectorAll('.nav ul a'));
   var map = {};
   links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
