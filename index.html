@@ -120,7 +120,7 @@ h3 { text-wrap: balance; color: var(--sage); }
 
 .badge {
   justify-self: center;
-  width: min(100%, 280px);
+  width: min(100%, 342px);
   aspect-ratio: 1;
   border-radius: 50%;
   background: radial-gradient(circle at 30% 25%, var(--steel), var(--coal) 70%);
@@ -207,6 +207,7 @@ section { padding-block: 56px; border-top: 1px solid var(--line); scroll-margin-
 
 /* Contact */
 .contact { display: grid; gap: 18px; justify-items: start; }
+.contact a[href^="mailto:"] { font-size: clamp(1.1rem, 4.2vw, 1.8rem); }
 
 
 footer { border-top: 1px solid var(--line); padding-block: 28px 8px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; color: var(--mute); font-size: 0.92rem; }
@@ -229,7 +230,7 @@ footer .label { color: var(--mute); }
 @media (max-width: 760px) {
   body { font-size: 16px; }
   .hero { grid-template-columns: minmax(0, 1fr); padding-block: 28px 48px; gap: 32px; }
-  .badge { width: min(70%, 220px); justify-self: start; order: -1; }
+  .badge { width: min(70%, 268px); justify-self: start; order: -1; }
   .orca, .job, .community { grid-template-columns: minmax(0, 1fr); }
   .job { gap: 16px; }
   section { padding-block: 40px; }
