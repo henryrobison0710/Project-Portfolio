@@ -200,6 +200,8 @@ section { padding-block: 56px; border-top: 1px solid var(--line); scroll-margin-
 .chip { font-family: var(--font-label); letter-spacing: 0.1em; text-transform: uppercase; font-weight: 600; font-size: 0.8rem; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--white); background: var(--coal); }
 
 /* Skills */
+.skill-group + .skill-group { margin-top: 34px; }
+.skill-group-title { font-family: var(--font-label); font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; font-size: 1.1rem; margin-bottom: 14px; color: var(--sage); }
 .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
 .skill { background: var(--coal); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; border-left: 4px solid var(--denim-deep); }
 .skill h3 { font-family: var(--font-label); font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; font-size: 1.05rem; }
@@ -523,14 +525,30 @@ footer .label { color: var(--mute); }
       <div class="sec-head">
         <p class="label"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 14.9,8.9 22,9.3 16.5,14 18.2,21 12,17.3 5.8,21 7.5,14 2,9.3 9.1,8.9"/></svg>Skills</p>
         <h2>What I bring to a team</h2>
+        <p>A mix of practical tools and technical experience, alongside the people skills I have developed through work, research, and leadership.</p>
       </div>
-      <div class="skills">
-        <div class="skill"><h3>Quick learner</h3><p>Picked up four front-of-house roles in a single season at Fisherman Jack's.</p></div>
-        <div class="skill"><h3>Adaptive thinker</h3><p>Comfortable switching stations and solving problems on a busy floor.</p></div>
-        <div class="skill"><h3>Good listener</h3><p>Hearing what a guest or teammate needs is the first step in getting it right.</p></div>
-        <div class="skill"><h3>Logical thinker</h3><p>Breaks problems into steps, from restaurant flow to live audio setups.</p></div>
-        <div class="skill"><h3>Respectful</h3><p>Works well with guests, coworkers and managers across very different roles.</p></div>
-        <div class="skill"><h3>Outgoing</h3><p>Easy to talk to, which suits hosting, serving and student government.</p></div>
+
+      <div class="skill-group">
+        <h3 class="skill-group-title">Hard Skills</h3>
+        <div class="skills">
+          <div class="skill"><h3>Excel &amp; spreadsheets</h3><p>Organizing large datasets, working with spreadsheet formulas, and improving efficiency through better workflows and shortcuts.</p></div>
+          <div class="skill"><h3>Data analysis &amp; visualization</h3><p>Analyzing environmental data, creating Excel graphs, identifying patterns, and interpreting trends across more than 80,000 research data points.</p></div>
+          <div class="skill"><h3>Research &amp; analysis</h3><p>Working with multi-year research datasets, evaluating information, and using evidence to develop clear findings.</p></div>
+          <div class="skill"><h3>Presentation development</h3><p>Organizing research and project information into visual materials and communicating findings to an audience.</p></div>
+          <div class="skill"><h3>Audio/visual production</h3><p>Operating a live soundboard and preparing ProPresenter slides to support church services and events.</p></div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3 class="skill-group-title">Soft Skills</h3>
+        <div class="skills">
+          <div class="skill"><h3>Quick learner</h3><p>Picked up four front-of-house roles in a single season at Fisherman Jack's.</p></div>
+          <div class="skill"><h3>Adaptive thinker</h3><p>Comfortable switching stations and solving problems on a busy floor.</p></div>
+          <div class="skill"><h3>Good listener</h3><p>Hearing what a guest or teammate needs is the first step in getting it right.</p></div>
+          <div class="skill"><h3>Logical thinker</h3><p>Breaks problems into steps, from restaurant flow to live audio setups.</p></div>
+          <div class="skill"><h3>Respectful</h3><p>Works well with guests, coworkers, and managers across very different roles.</p></div>
+          <div class="skill"><h3>Outgoing</h3><p>Easy to talk to, which suits hosting, serving, and student government.</p></div>
+        </div>
       </div>
     </section>
 
